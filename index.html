@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       
+      }
+      body{
+         background-image: url(vecteezy_empty-background-with-wall-and-tropical-leaves-illustration_22336539.jpg);
+         background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat; 
+      }
+
+      .header {
+        width: 90%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        backdrop-filter: blur(5px);
+        background: linear-gradient(190deg, #addd71, #00f2fe);
+        position: sticky;
+        top: 5px;
+        height: 70px;
+         padding: 15px 20px;
+  border-radius: 12px; /* Rounded corners */
+  margin-left: 60px;
+  
+      }
+
+      .profile {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        color: white;
+        background-color: blue;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 100px;
+        cursor: pointer;
+      }
+
+      a:link {
+        text-decoration: none;
+      }
+
+      ul {
+        width: 70%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        border-radius: 15px;
+
+        li {
+          list-style: none;
+          border: 2px solid whitesmoke; 
+          padding: 10px;
+          font-size: larger;
+          font-weight: 600;
+          border-radius: 10px;
+          background: linear-gradient(60deg, black, rgb(228, 213, 213));
+          color: whitesmoke;
+          transition: 0.2s;
+        }
+
+        li:hover {
+          cursor: pointer;
+          scale: 1.2;
+          background: linear-gradient(rgb(228, 213, 213), black);
+        }
+      }
+
+      .main {
+        width: 100%;
+        height: 460px;
+        padding: 10px;
+      }
+
+      .container {
+        width: 100%;
+        height: 330px;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        gap: 70px;
+        
+      }
+
+      .box {
+        width: 30%;
+        color: rgb(84, 17, 17);
+        font-size: 20px;
+        text-align: none;
+        height: 300px;
+        padding: 20px 20px;
+        box-shadow: 0 .1875rem .4375rem 0 rgba(10, 10, 80, 20), 0 .0625rem .125rem 0 rgba(0, 0, 0, .11); */
+        
+      }
+
+      .box1,
+      .box2,
+      .box3 {
+        background-color: rgb(205, 203, 203);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <ul>
+       <a href="./index.html" target="_blank"><li>Home</li></a>
+            <a href="./project.html" target="_blank"><li>Project</li></a>
+            <a href="./contact.html" target="_blank"><li>Contact</li></a> 
+      </ul>
+      <a href="https://www.google.com/" target="_blank">
+        <div class="profile">Profile</div>
+      </a>
+    </div>
+
+    <div class="main">
+      <div class="container">
+        <div class="box box1">
+          <h2><u>Indroduction</u></h2>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic porro
+            esse reprehenderit voluptate qui cum maiores magni excepturi!
+            Architecto eligendi recusandae quia fugiat dolore doloremque,
+            obcaecati facere quisquam iste delectus quo, sit magnam quas ipsam
+            possimus quae iure, vel adipisci eius. Animi dolorum laborum placeat
+            itaque inventore. Quae, animi debitis?
+          </p>
+        </div>
+        <div class="box box2">
+          <h2><u>Education</u></h2>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic porro
+            esse reprehenderit voluptate qui cum maiores magni excepturi!
+            <span style="color: red;">Architecto eligendi recusandae quia fugiat dolore doloremque,</span>
+            obcaecati facere quisquam iste delectus quo, sit magnam quas ipsam
+            possimus quae iure, vel adipisci eius. Animi dolorum laborum placeat
+            itaque inventore. Quae, animi debitis?
+          </p>
+        </div>
+        <div class="box box3">
+          <h2><u>Experience</u></h2>
+          <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic porro
+            esse reprehenderit voluptate qui cum maiores magni excepturi!
+            Architecto eligendi recusandae quia fugiat dolore doloremque,
+            obcaecati facere quisquam iste delectus quo, sit magnam quas ipsam
+            possimus quae iure, vel adipisci eius. Animi dolorum laborum placeat
+            itaque inventore. Quae, animi debitis?
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
